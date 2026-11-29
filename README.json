@@ -248,7 +248,7 @@
                 "open_issues": 71,
                 "owner": "dotnet-architecture",
                 "repo": "eShopOnContainers",
-                "stars": 24266,
+                "stars": 24264,
                 "topics": [
                   "ddd",
                   "ddd-patterns",
@@ -368,7 +368,7 @@
                 "open_issues": 43,
                 "owner": "aspnetrun",
                 "repo": "run-aspnetcore-microservices",
-                "stars": 3279,
+                "stars": 3280,
                 "topics": [
                   "api-gateway",
                   "aspnet-core",
@@ -602,7 +602,7 @@
                 "open_issues": 1,
                 "owner": "WolfgangOfner",
                 "repo": "MicroserviceDemo",
-                "stars": 582,
+                "stars": 583,
                 "topics": []
               },
               "first_seen": "2026-08-28T05:03:52.246Z"
@@ -2299,7 +2299,7 @@
                 "open_issues": 1,
                 "owner": "MassTransit",
                 "repo": "MassTransit",
-                "stars": 7812,
+                "stars": 7813,
                 "topics": [
                   "azure-service-bus",
                   "c-sharp",
@@ -2355,7 +2355,7 @@
                 "language": "C#",
                 "license": "NOASSERTION",
                 "last_commit": "2026-10-26T20:47:40Z",
-                "open_issues": 134,
+                "open_issues": 139,
                 "owner": "zeromq",
                 "repo": "netmq",
                 "stars": 3177,
@@ -2381,7 +2381,7 @@
                 "id": 1645954,
                 "language": "C#",
                 "license": "MIT",
-                "last_commit": "2026-11-27T07:50:35Z",
+                "last_commit": "2026-11-28T18:38:48Z",
                 "open_issues": 2,
                 "owner": "EasyNetQ",
                 "repo": "EasyNetQ",
@@ -2411,7 +2411,7 @@
                 "open_issues": 22,
                 "owner": "rebus-org",
                 "repo": "Rebus",
-                "stars": 2675,
+                "stars": 2676,
                 "topics": [
                   "c-sharp",
                   "message-bus",
@@ -2477,7 +2477,7 @@
                 "language": "C#",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T04:02:12Z",
-                "open_issues": 122,
+                "open_issues": 142,
                 "owner": "rabbitmq",
                 "repo": "rabbitmq-dotnet-client",
                 "stars": 2290,
@@ -2623,7 +2623,7 @@
                 "open_issues": 63,
                 "owner": "ThreeMammals",
                 "repo": "Ocelot",
-                "stars": 8717,
+                "stars": 8719,
                 "topics": [
                   "api-gateway",
                   "aspnetcore",
@@ -2824,7 +2824,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:02:45.075Z",
+    "last_updated": "2026-11-29T01:49:32.659Z",
     "original_repository_info": {
       "archived": false,
       "description": "💎 A collection of awesome training series, articles, videos, books, courses, sample projects, and tools for Microservices in .NET",
@@ -2836,7 +2836,7 @@
       "open_issues": 8,
       "owner": "mjebrahimi",
       "repo": "Awesome-Microservices-DotNet",
-      "stars": 3095,
+      "stars": 3096,
       "topics": [
         "asp-net",
         "asp-net-core",
