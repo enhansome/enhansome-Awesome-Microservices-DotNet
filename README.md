@@ -304,7 +304,7 @@ May 2020
 
 7. [AspnetRun Microservices Renewed !](https://mehmetozkaya.medium.com/aspnetrun-microservices-renewed-d08901b5e06f)
 
-**Repository :** <https://github.com/aspnetrun/run-aspnetcore-microservices> ⭐ 3,280 | 🐛 44 | 🌐 C# | 📅 2026-03-09
+**Repository :** <https://github.com/aspnetrun/run-aspnetcore-microservices> ⭐ 3,279 | 🐛 44 | 🌐 C# | 📅 2026-03-09
 
 ## Books
 
@@ -375,7 +375,7 @@ May 2020
   * **Repository :** <https://github.com/mmacneil/ASPNETCoreDockerMicroservices> ⭐ 170 | 🐛 3 | 🌐 C# | 📅 2017-12-28
 
 * [Microservices with event sourcing using .NET Core](https://medium.com/@madslundt/microservices-with-event-sourcing-using-net-core-33e3074171f5)
-  * **Repository :** <https://github.com/madslundt/NetCoreMicroservicesSample> ⭐ 698 | 🐛 6 | 🌐 C# | 📅 2023-03-03
+  * **Repository :** <https://github.com/madslundt/NetCoreMicroservicesSample> ⭐ 697 | 🐛 6 | 🌐 C# | 📅 2023-03-03
 
 * [Microservice Architecture in ASP.NET Core with API Gateway](https://www.codewithmukesh.com/blog/microservice-architecture-in-aspnet-core/)
   * **Repository :** <https://github.com/iammukeshm/Microservice.WebApi> ⭐ 101 | 🐛 0 | 🌐 C# | 📅 2020-07-18
@@ -445,11 +445,11 @@ May 2020
 
 ## Sample Projects
 
-* <https://github.com/vietnam-devs/coolstore-microservices> ⭐ 2,534 | 🐛 32 | 🌐 C# | 📅 2023-03-07
+* <https://github.com/vietnam-devs/coolstore-microservices> ⭐ 2,533 | 🐛 32 | 🌐 C# | 📅 2023-03-07
 
 * <https://github.com/asc-lab/dotnetcore-microservices-poc> ⭐ 1,939 | 🐛 8 | 🌐 CSS | 📅 2026-09-17
 
-* <https://github.com/EdwinVW/pitstop> ⭐ 1,166 | 🐛 1 | 🌐 JavaScript | 📅 2026-12-01
+* <https://github.com/EdwinVW/pitstop> ⭐ 1,166 | 🐛 0 | 🌐 JavaScript | 📅 2026-12-01
 
 * <https://github.com/devmentors/DNC-DShop> ⭐ 1,014 | 🐛 11 | 🌐 Shell | 📅 2019-05-09
 
@@ -457,7 +457,7 @@ May 2020
 
 * <https://github.com/chayxana/Restaurant-App> ⭐ 779 | 🐛 20 | 🌐 HTML | 📅 2026-02-24
 
-* <https://github.com/madslundt/NetCoreMicroservicesSample> ⭐ 698 | 🐛 6 | 🌐 C# | 📅 2023-03-03
+* <https://github.com/madslundt/NetCoreMicroservicesSample> ⭐ 697 | 🐛 6 | 🌐 C# | 📅 2023-03-03
 
 * <https://github.com/SteeltoeOSS/Samples/tree/master/MusicStore> ⭐ 647 | 🐛 10 | 🌐 C# | 📅 2026-11-19
 
@@ -485,7 +485,7 @@ May 2020
 
 * <https://github.com/suadev/dotnet-istanbul-microservices-demo> ⭐ 138 | 🐛 0 | 🌐 C# | 📅 2022-12-08
 
-* <https://github.com/osstotalsoft/nbb> ⭐ 136 | 🐛 8 | 🌐 C# | 📅 2026-10-29
+* <https://github.com/osstotalsoft/nbb> ⭐ 136 | 🐛 8 | 🌐 C# | 📅 2026-12-02
 
 * <https://github.com/netcorebcn/quiz> ⭐ 124 | 🐛 1 | 🌐 C# | 📅 2018-11-19
 
@@ -495,7 +495,7 @@ May 2020
 
 * <https://github.com/dzimchuk/book-fast-service-fabric> ⭐ 88 | 🐛 18 | 🌐 C# | 📅 2022-12-08
 
-* <https://github.com/MarcelMichau/fake-survey-generator> ⭐ 87 | 🐛 1 | 🌐 C# | 📅 2026-12-01
+* <https://github.com/MarcelMichau/fake-survey-generator> ⭐ 87 | 🐛 12 | 🌐 C# | 📅 2026-12-01
 
 * <https://github.com/aramkoukia/microservices-prototype> ⭐ 80 | 🐛 0 | 🌐 C# | 📅 2018-02-25
 
@@ -551,25 +551,25 @@ May 2020
 
 ### Messaging
 
-* [MassTransit](https://github.com/MassTransit/MassTransit) ⭐ 7,813 | 🐛 1 | 🌐 C# | 📅 2026-10-21 - Distributed Application Framework for .NET
-* [CAP](https://github.com/dotnetcore/CAP) ⭐ 7,133 | 🐛 10 | 🌐 C# | 📅 2026-12-01 - Distributed transaction solution in micro-service base on eventually consistency, also an eventbus with Outbox pattern
-* [ZeroMQ](https://github.com/zeromq/netmq) ⭐ 3,177 | 🐛 139 | 🌐 C# | 📅 2026-10-26 - A 100% native C# implementation of ZeroMQ for .NET
+* [MassTransit](https://github.com/MassTransit/MassTransit) ⭐ 7,811 | 🐛 1 | 🌐 C# | 📅 2026-10-21 - Distributed Application Framework for .NET
+* [CAP](https://github.com/dotnetcore/CAP) ⭐ 7,133 | 🐛 7 | 🌐 C# | 📅 2026-12-02 - Distributed transaction solution in micro-service base on eventually consistency, also an eventbus with Outbox pattern
+* [ZeroMQ](https://github.com/zeromq/netmq) ⭐ 3,174 | 🐛 139 | 🌐 C# | 📅 2026-10-26 - A 100% native C# implementation of ZeroMQ for .NET
 * [EasyNetQ](https://github.com/EasyNetQ/EasyNetQ) ⭐ 3,061 | 🐛 2 | 🌐 C# | 📅 2026-11-28 - An easy to use .NET API for RabbitMQ
-* [Rebus](https://github.com/rebus-org/Rebus) ⭐ 2,676 | 🐛 22 | 🌐 C# | 📅 2026-11-26 - Simple and lean service bus implementation for .NET
-* [Brighter](https://github.com/BrighterCommand/Brighter) ⭐ 2,495 | 🐛 120 | 🌐 C# | 📅 2026-11-30 - Command Dispatcher, Processor, and Distributed Task Queue
-* [RabbitMQ](https://github.com/rabbitmq/rabbitmq-dotnet-client) ⭐ 2,290 | 🐛 129 | 🌐 C# | 📅 2026-11-30 - RabbitMQ .NET client for .NET Standard 2.0+ and .NET 4.6.1+
-* [NServiceBus](https://github.com/Particular/NServiceBus) ⭐ 2,168 | 🐛 290 | 🌐 C# | 📅 2026-11-30 - The most popular service bus for .NET
-* [Silverback](https://github.com/BEagle1984/silverback) ⭐ 285 | 🐛 9 | 🌐 C# | 📅 2026-12-01 - Silverback is a simple but feature-rich message bus for .NET (supports Kafka, RabbitMQ and MQTT).
-* [Kafka](https://github.com/confluentinc/confluent-kafka-dotnet/) ⭐ 280 | 🐛 481 | 🌐 C# | 📅 2026-12-01 - Confluent's Apache Kafka .NET client
+* [Rebus](https://github.com/rebus-org/Rebus) ⭐ 2,675 | 🐛 22 | 🌐 C# | 📅 2026-11-26 - Simple and lean service bus implementation for .NET
+* [Brighter](https://github.com/BrighterCommand/Brighter) ⭐ 2,494 | 🐛 118 | 🌐 C# | 📅 2026-12-02 - Command Dispatcher, Processor, and Distributed Task Queue
+* [RabbitMQ](https://github.com/rabbitmq/rabbitmq-dotnet-client) ⭐ 2,288 | 🐛 116 | 🌐 C# | 📅 2026-12-02 - RabbitMQ .NET client for .NET Standard 2.0+ and .NET 4.6.1+
+* [NServiceBus](https://github.com/Particular/NServiceBus) ⭐ 2,168 | 🐛 290 | 🌐 C# | 📅 2026-12-02 - The most popular service bus for .NET
+* [Silverback](https://github.com/BEagle1984/silverback) ⭐ 285 | 🐛 9 | 🌐 C# | 📅 2026-12-02 - Silverback is a simple but feature-rich message bus for .NET (supports Kafka, RabbitMQ and MQTT).
+* [Kafka](https://github.com/confluentinc/confluent-kafka-dotnet/) ⭐ 280 | 🐛 480 | 🌐 C# | 📅 2026-12-01 - Confluent's Apache Kafka .NET client
 
 ### Api Gateway
 
-* [YARP](https://github.com/microsoft/reverse-proxy) ⭐ 9,664 | 🐛 195 | 🌐 C# | 📅 2026-11-30 - YARP (which stands for "YARP: A Reverse Proxy") is a toolkit for developing high-performance HTTP reverse proxy applications
+* [YARP](https://github.com/microsoft/reverse-proxy) ⭐ 9,665 | 🐛 195 | 🌐 C# | 📅 2026-11-30 - YARP (which stands for "YARP: A Reverse Proxy") is a toolkit for developing high-performance HTTP reverse proxy applications
 * [Ocelot](https://github.com/ThreeMammals/Ocelot) ⭐ 8,721 | 🐛 63 | 🌐 C# | 📅 2026-11-23 - .NET core API Gateway
 
 ### Service Discovery
 
-* [Consul.NET](https://github.com/G-Research/consuldotnet) ⭐ 370 | 🐛 3 | 🌐 C# | 📅 2026-11-27 - Consul.NET is a .NET client library for the [HashiCorp Consul](https://github.com/hashicorp/consul) ⭐ 30,133 | 🐛 1,453 | 🌐 Go | 📅 2026-12-01 HTTP API
+* [Consul.NET](https://github.com/G-Research/consuldotnet) ⭐ 370 | 🐛 3 | 🌐 C# | 📅 2026-12-02 - Consul.NET is a .NET client library for the [HashiCorp Consul](https://github.com/hashicorp/consul) ⭐ 30,135 | 🐛 1,457 | 🌐 Go | 📅 2026-12-02 HTTP API
 
 ### Frameworks
 
@@ -579,12 +579,12 @@ May 2020
 ### Other
 
 * [Project Tye](https://github.com/dotnet/tye) ⚠️ Archived - Tye is a tool that makes developing, testing, and deploying microservices and distributed applications easier
-* [Health Checks](https://github.com/xabaril/AspNetCore.Diagnostics.HealthChecks) ⭐ 4,373 | 🐛 379 | 🌐 C# | 📅 2026-06-22 - Enterprise HealthChecks for ASP.NET Core Diagnostics Package
-* [Dapr](https://github.com/dapr/dotnet-sdk) ⭐ 1,201 | 🐛 199 | 🌐 C# | 📅 2026-11-16 - Dapr SDK for .NET ([Dapr](https://github.com/dapr/dapr) ⭐ 26,229 | 🐛 517 | 🌐 Go | 📅 2026-11-30 is a portable, event-driven, serverless runtime for building distributed applications)
+* [Health Checks](https://github.com/xabaril/AspNetCore.Diagnostics.HealthChecks) ⭐ 4,372 | 🐛 378 | 🌐 C# | 📅 2026-06-22 - Enterprise HealthChecks for ASP.NET Core Diagnostics Package
+* [Dapr](https://github.com/dapr/dotnet-sdk) ⭐ 1,201 | 🐛 200 | 🌐 C# | 📅 2026-11-16 - Dapr SDK for .NET ([Dapr](https://github.com/dapr/dapr) ⭐ 26,236 | 🐛 525 | 🌐 Go | 📅 2026-12-02 is a portable, event-driven, serverless runtime for building distributed applications)
 
 ## Contribution
 
-Contributions are always welcome! Feel free to open an [issue](https://github.com/mjebrahimi/Awesome-Microservices-NetCore/issues/new) ⭐ 3,096 | 🐛 8 | 📅 2024-10-31 or create a pull request.
+Contributions are always welcome! Feel free to open an [issue](https://github.com/mjebrahimi/Awesome-Microservices-NetCore/issues/new) ⭐ 3,094 | 🐛 8 | 📅 2024-10-31 or create a pull request.
 
 ## License
 
@@ -594,4 +594,4 @@ To the extent possible under law, [Mohammad Javad Ebrahimi](https://github.com/m
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
